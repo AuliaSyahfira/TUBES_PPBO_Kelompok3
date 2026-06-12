@@ -105,7 +105,7 @@ Data pengguna akan disimpan sebelum aplikasi ditutup.
 - **Bahasa:** C++
 - **Paradigma:** Object-Oriented Programming (OOP)
 - **Penyimpanan Data:** File Handling
-- **Compiler:** GCC / MinGW / Dev-C++ / VS Code
+- **Compiler:** VS Code
 
 ---
 
