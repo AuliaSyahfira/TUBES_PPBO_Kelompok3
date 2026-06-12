@@ -109,74 +109,11 @@ Data pengguna akan disimpan sebelum aplikasi ditutup.
 
 ---
 
-# 📂 Struktur Program
-
-```bash
-ATM_Project/
-│
-├── main.cpp
-├── model.h
-├── registrasi_login.h
-├── cek_saldo.h
-├── setor_saldo.h
-├── tarik_saldo.h
-├── laporan_keuangan.h
-├── cek_data_user.h
-├── data_user.txt
-└── laporan.txt
-```
-
----
-
-# ▶️ Cara Menjalankan Program
-
-### 1. Clone repository
-```bash
-git clone <link-repository>
-```
-
-### 2. Masuk ke folder project
-```bash
-cd ATM_Project
-```
-
-### 3. Compile program
-```bash
-g++ main.cpp -o atm
-```
-
-### 4. Jalankan program
-```bash
-./atm
-```
-
----
-
-# 🔄 Alur Penggunaan
-
-```text
-Mulai
- ↓
-Registrasi / Login
- ↓
-Menu ATM
- ├── Cek Saldo
- ├── Setor Tunai
- ├── Tarik Tunai
- ├── Laporan Keuangan
- ├── Cek Data User
- ↓
-Simpan Data
- ↓
-Keluar
-```
-
----
-
 # 👥 Tim Pengembang
-Kelompok 7 – Mini ATM System
+1. Patricia Putri Josephine Situmeang(PM) - 251402119
+2. Aliyah Briek Salem Ghuzie - 251402010
+3. Chyntia Rachel Anandita Hutabarat - 251402022
+4. Aulia Syahfira - 251402104
+5. Vascha Uli Lumbantoruan - 251402125
+6. Ainuha Suraiya - 251402122
 
----
-
-## 📄 Lisensi
-Proyek ini dibuat untuk keperluan pembelajaran dan pengembangan akademik.
